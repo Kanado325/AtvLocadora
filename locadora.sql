@@ -34,8 +34,27 @@ INSERT INTO clientes (nome, email, telefone) VALUES
 	`data_devolucao` date,
 	`devolvido` tinyint(1) DEFAULT 1
 	)
+	
+	ALTER TABLE locacoes
+	ADD id_cliente INT NOT NULL,
+	ADD id_jogo INT NOT NULL;
+
+	ALTER TABLE locacoes
+	ADD CONSTRAINT fk_locacao_cliente
+	FOREIGN KEY (id_cliente)
+	REFERENCES clientes(id_cliente);
+
+	ALTER TABLE locacoes
+	ADD CONSTRAINT fk_locacao_jogo
+	FOREIGN KEY (id_jogo)
+	REFERENCES jogos(id_jogo);
 
 	INSERT INTO locacoes (data_locacao, data_devolucao, devolvido) VALUES
 	('2026-07-01', '2026-07-05', 1),
 	('2026-07-10', NULL, 0),
 	('2026-07-12', '2026-07-15', 1);
+
+
+
+
+
