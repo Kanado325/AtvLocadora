@@ -39,7 +39,6 @@ if (isset($_SESSION['erro'])) {
 
 /* Fundo */
 body {
-
     min-height: 100vh;
 
     display: flex;
@@ -48,12 +47,12 @@ body {
 
     align-items: center;
 
+    padding: 20px;
 
     background: linear-gradient(135deg, #021c14, #064e3b, #052e24);
 
-    color: white;
-
-    overflow: hidden;
+    overflow-y: auto;
+    
 }
 
 
