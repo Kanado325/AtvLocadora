@@ -454,7 +454,6 @@ if (isset($_SESSION['erro'])) {
                     <?php endwhile; ?>
                 </select>
             </div>
-            <br>
 
             <div class="form-group">
                 <label for="id_jogo">jogo</label>
@@ -474,7 +473,6 @@ if (isset($_SESSION['erro'])) {
                     <?php endwhile; ?>
                 </select>
             </div>
-            <br>
 
             <div class="form-group">
                 <label for="data_locacao">Data de Locação</label>
